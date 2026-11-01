@@ -1,0 +1,27 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>kashikoi</title>
+  <script src="/apps.js"></script>
+  <script>
+    (function () {
+      var target = window.kashikoiResolve(location.pathname, location.search, location.hash);
+      if (target && target !== location.pathname + location.search + location.hash) location.replace(target);
+    })();
+  </script>
+  <style>
+    body { margin: 0; min-height: 100vh; display: grid; place-items: center; font: 18px/1.5 system-ui, -apple-system, sans-serif;
+      color: #0f172a; background: linear-gradient(#3b82d6, #d8eefb); }
+    main { background: rgba(255,255,255,.8); padding: 28px 32px; border-radius: 16px; text-align: center; max-width: 420px; }
+    a { color: #0369a1; font-weight: 600; }
+  </style>
+</head>
+<body>
+  <main>
+    <h1>Lost in the clouds</h1>
+    <p>That page doesn't exist. <a href="/">See all the apps</a>.</p>
+  </main>
+</body>
+</html>
