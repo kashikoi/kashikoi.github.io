@@ -13,7 +13,7 @@ window.KASHIKOI_APPS = [
   { name: "Cirrus", blurb: "Movie tracker" },
   { name: "Stratus", blurb: "Passport stamps" },
   { name: "Anvil", blurb: "" },
-  { name: "ArmyQuest", blurb: "Army Quest I: In Pursuit of the Eagle — coming soon to Wafflecade", moved: "https://www.wafflecade.com/" },
+  { name: "ArmyQuest", blurb: "Army Quest I: In Pursuit of the Eagle — coming soon to Wafflecade", moved: "https://www.wafflecade.com/armyquest/" },
 ];
 
 // Returns where a path whose first segment matches an app (in any case) should go, or null.
