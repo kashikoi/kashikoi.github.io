@@ -1,18 +1,19 @@
 // The kashikoi apps hosted as project sites. Paths on GitHub Pages are case-sensitive, so this list is how
 // lowercase (or any-case) addresses like /uncinus/ get routed to /Uncinus/. Apps with `moved` now live elsewhere:
 // every path under them (any case) goes to that URL, and the directory links straight there.
+// `preservePath` keeps an app's tutorials, query and hash at its new home.
 window.KASHIKOI_APPS = [
   { name: "Uncinus", blurb: "Sky soccer — every phone is a blocky player" },
   { name: "Volutus", blurb: "Co-op weather game — every phone is a cloud" },
-  { name: "Cumulus", blurb: "Personal finance dashboard" },
-  { name: "Nimbus", blurb: "To-do & agenda" },
-  { name: "Arcus", blurb: "Goal execution planner" },
-  { name: "Virga", blurb: "Inventory & side-hustle planner" },
-  { name: "Velum", blurb: "Recipes, weekly menu & groceries" },
-  { name: "Pileus", blurb: "Forecast journal & calibration" },
-  { name: "Cirrus", blurb: "Movie tracker" },
-  { name: "Stratus", blurb: "Passport stamps" },
-  { name: "Anvil", blurb: "" },
+  { name: "Cumulus", blurb: "Personal finance dashboard — Wafflemade", moved: "https://www.wafflemade.com/cumulus/", preservePath: true },
+  { name: "Nimbus", blurb: "To-do & agenda — Wafflemade", moved: "https://www.wafflemade.com/nimbus/", preservePath: true },
+  { name: "Arcus", blurb: "Goal execution planner — Wafflemade", moved: "https://www.wafflemade.com/arcus/", preservePath: true },
+  { name: "Virga", blurb: "Inventory & side-hustle planner — Wafflemade", moved: "https://www.wafflemade.com/virga/", preservePath: true },
+  { name: "Velum", blurb: "Recipes, weekly menu & groceries — Wafflemade", moved: "https://www.wafflemade.com/velum/", preservePath: true },
+  { name: "Pileus", blurb: "Forecast journal & calibration — Wafflemade", moved: "https://www.wafflemade.com/pileus/", preservePath: true },
+  { name: "Cirrus", blurb: "Movie tracker — Wafflemade", moved: "https://www.wafflemade.com/cirrus/", preservePath: true },
+  { name: "Stratus", blurb: "Passport stamps — Wafflemade", moved: "https://www.wafflemade.com/stratus/", preservePath: true },
+  { name: "Anvil", blurb: "Personal runbooks & how-tos — Wafflemade", moved: "https://www.wafflemade.com/anvil/", preservePath: true },
   { name: "ArmyQuest", blurb: "Army Quest I: In Pursuit of the Eagle — coming soon to Wafflecade", moved: "https://www.wafflecade.com/armyquest/" },
 ];
 
@@ -23,7 +24,11 @@ window.kashikoiResolve = function (pathname, search, hash) {
   const seg = decodeURIComponent(m[1]).toLowerCase();
   const app = window.KASHIKOI_APPS.find((a) => a.name.toLowerCase() === seg);
   if (!app) return null;
-  if (app.moved) return app.moved;
+  if (app.moved) {
+    return app.preservePath
+      ? app.moved.replace(/\/$/, "") + (m[2] || "/") + (search || "") + (hash || "")
+      : app.moved;
+  }
   if (app.name === m[1]) return null;
   return `/${app.name}${m[2] || "/"}${search || ""}${hash || ""}`;
 };
