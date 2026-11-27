@@ -4,7 +4,7 @@
 // `preservePath` keeps an app's tutorials, query and hash at its new home.
 window.KASHIKOI_APPS = [
   { name: "Uncinus", blurb: "Sky soccer — every phone is a blocky player" },
-  { name: "Volutus", blurb: "Co-op weather game — every phone is a cloud" },
+  { name: "Volutus", blurb: "Co-op weather game — every phone is a cloud — Wafflecade", moved: "https://www.wafflecade.com/volutus/", preservePath: true },
   { name: "Cumulus", blurb: "Personal finance dashboard — Wafflemade", moved: "https://www.wafflemade.com/cumulus/", preservePath: true },
   { name: "Nimbus", blurb: "To-do & agenda — Wafflemade", moved: "https://www.wafflemade.com/nimbus/", preservePath: true },
   { name: "Arcus", blurb: "Goal execution planner — Wafflemade", moved: "https://www.wafflemade.com/arcus/", preservePath: true },

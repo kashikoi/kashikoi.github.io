@@ -11,6 +11,8 @@ Root GitHub Pages site for the kashikoi apps.
   the directory links there. **ArmyQuest** (now a private repo, Pages turned off) moved to Wafflecade;
   `ArmyQuest/index.html` redirects and `ArmyQuest/sw.js` replaces the game's old offline service worker so earlier
   visitors stop getting the cached game. Those files only show because the ArmyQuest project site no longer exists.
+- **Volutus** (now a private repo, Pages turned off) is played at `https://www.wafflecade.com/volutus/`.
+  `Volutus/index.html` redirects; `preservePath: true` keeps old QR links (`/Volutus/play.html?room=ABCD`) working.
 - Cumulus, Nimbus, Arcus, Cirrus, Velum, Virga, Pileus, Stratus and Anvil now have private repositories and separate
   Cloudflare Pages projects, served under lowercase paths at `https://www.wafflemade.com/<app>/`.
   Their `<App>/index.html` pages redirect old landing links; `preservePath: true` in `apps.js` also carries old

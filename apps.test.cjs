@@ -20,6 +20,11 @@ test("bare app names gain a slash and arbitrary suffixes cannot change the desti
   assert.equal(resolve("/Cumulus/https://example.com", "", ""), "https://www.wafflemade.com/cumulus/https://example.com");
 });
 
+test("old Volutus links, including QR room codes, land on Wafflecade", () => {
+  assert.equal(resolve("/Volutus/", "", ""), "https://www.wafflecade.com/volutus/");
+  assert.equal(resolve("/volutus/play.html", "?room=ABCD", ""), "https://www.wafflecade.com/volutus/play.html?room=ABCD");
+});
+
 test("Army Quest and still-public apps retain their existing redirect behavior", () => {
   assert.equal(resolve("/armyquest/old-file.js", "?x=1", "#old"), "https://www.wafflecade.com/armyquest/");
   assert.equal(resolve("/uncinus/play.html", "?room=ABCD", ""), "/Uncinus/play.html?room=ABCD");
