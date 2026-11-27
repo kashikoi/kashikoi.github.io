@@ -1,0 +1,25 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Army Quest has moved to Wafflecade</title>
+  <meta http-equiv="refresh" content="0; url=https://www.wafflecade.com/" />
+  <script>
+    // Drop the old offline copy, then head to the new home.
+    (function () {
+      var go = function () { location.replace("https://www.wafflecade.com/"); };
+      try {
+        if (!("serviceWorker" in navigator)) return go();
+        navigator.serviceWorker.getRegistrations().then(function (regs) {
+          return Promise.all(regs.filter(function (r) { return /\/ArmyQuest\/$/i.test(r.scope); })
+            .map(function (r) { return r.unregister(); }));
+        }).then(go, go);
+      } catch (e) { go(); }
+    })();
+  </script>
+</head>
+<body>
+  <p>Army Quest has moved to <a href="https://www.wafflecade.com/">Wafflecade</a>.</p>
+</body>
+</html>

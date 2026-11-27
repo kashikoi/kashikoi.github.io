@@ -25,7 +25,7 @@
   </main>
   <script>
     document.getElementById("apps").innerHTML = window.KASHIKOI_APPS.map(function (a) {
-      return '<li><a href="/' + a.name + '/"><b>' + a.name + "</b><small>" + (a.blurb || "&nbsp;") + "</small></a></li>";
+      return '<li><a href="' + (a.moved || "/" + a.name + "/") + '"><b>' + a.name + "</b><small>" + (a.blurb || "&nbsp;") + "</small></a></li>";
     }).join("");
   </script>
 </body>
