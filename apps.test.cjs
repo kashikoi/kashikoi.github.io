@@ -20,9 +20,19 @@ test("bare app names gain a slash and arbitrary suffixes cannot change the desti
   assert.equal(resolve("/Cumulus/https://example.com", "", ""), "https://www.wafflemade.com/cumulus/https://example.com");
 });
 
-test("old Volutus links, including QR room codes, land on Wafflecade", () => {
-  assert.equal(resolve("/Volutus/", "", ""), "https://www.wafflecade.com/volutus/");
-  assert.equal(resolve("/volutus/play.html", "?room=ABCD", ""), "https://www.wafflecade.com/volutus/play.html?room=ABCD");
+test("old Volutus links, including QR room codes, land on Rain Makers", () => {
+  assert.equal(resolve("/Volutus/", "", ""), "https://www.wafflecade.com/rainmakers/");
+  assert.equal(resolve("/volutus/play.html", "?room=ABCD", ""), "https://www.wafflecade.com/rainmakers/play.html?room=ABCD");
+  assert.equal(resolve("/VoLuTuS/play.html", "?room=ABCD", "#join"), "https://www.wafflecade.com/rainmakers/play.html?room=ABCD#join");
+});
+
+test("the old Volutus landing page preserves its query and fragment", () => {
+  const html = fs.readFileSync(path.join(__dirname, "Volutus", "index.html"), "utf8");
+  const script = html.match(/<script>([\s\S]*?)<\/script>/)[1];
+  let destination;
+  const location = { search: "?room=ABCD", hash: "#join", replace: (url) => { destination = url; } };
+  vm.runInNewContext(script, { location });
+  assert.equal(destination, "https://www.wafflecade.com/rainmakers/?room=ABCD#join");
 });
 
 test("Army Quest and still-public apps retain their existing redirect behavior", () => {
