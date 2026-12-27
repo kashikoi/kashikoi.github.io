@@ -7,7 +7,7 @@ window.KASHIKOI_APPS = [
   { name: "Volutus", label: "Rain Makers", blurb: "Co-op weather game — every phone is a cloud — Wafflecade", moved: "https://www.wafflecade.com/rainmakers/", preservePath: true },
   { name: "Cumulus", blurb: "Allclear: get paid, pay it down, all clear — Wafflemade", moved: "https://www.wafflemade.com/allclear/", preservePath: true },
   { name: "Nimbus", blurb: "Daymark: chart your course, one day at a time — Wafflemade", moved: "https://www.wafflemade.com/daymark/", preservePath: true },
-  { name: "Arcus", blurb: "Goal execution planner — Wafflemade", moved: "https://www.wafflemade.com/arcus/", preservePath: true },
+  { name: "Arcus", blurb: "Homestretch: break it down, keep moving, bring it home — Wafflemade", moved: "https://www.wafflemade.com/homestretch/", preservePath: true },
   { name: "Virga", blurb: "Inventory & side-hustle planner — Wafflemade", moved: "https://www.wafflemade.com/virga/", preservePath: true },
   { name: "Velum", blurb: "Flatiron: plan the week, shop once, eat well — Wafflemade", moved: "https://www.wafflemade.com/flatiron/", preservePath: true },
   { name: "Pileus", blurb: "Forecast journal & calibration — Wafflemade", moved: "https://www.wafflemade.com/pileus/", preservePath: true },
