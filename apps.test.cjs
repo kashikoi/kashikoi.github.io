@@ -8,7 +8,7 @@ vm.runInNewContext(fs.readFileSync(path.join(__dirname, "apps.js"), "utf8"), con
 const resolve = context.window.kashikoiResolve;
 
 test("old personal-app paths keep tutorials, queries and fragments at Wafflemade", () => {
-  const renamed = { Cumulus: "allclear", Nimbus: "daymark", Arcus: "homestretch", Cirrus: "nightwatch", Velum: "flatiron", Stratus: "landfall", Pileus: "groundtruth", Virga: "outpost" };
+  const renamed = { Cumulus: "allclear", Nimbus: "daymark", Arcus: "homestretch", Cirrus: "nightwatch", Velum: "flatiron", Stratus: "landfall", Pileus: "groundtruth", Virga: "outpost", Anvil: "pegboard" };
   for (const app of ["Cumulus", "Nimbus", "Arcus", "Cirrus", "Velum", "Virga", "Pileus", "Stratus", "Anvil"]) {
     const path = renamed[app] || app.toLowerCase();
     assert.equal(resolve("/" + app + "/", "", ""), "https://www.wafflemade.com/" + path + "/");

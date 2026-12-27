@@ -13,7 +13,7 @@ window.KASHIKOI_APPS = [
   { name: "Pileus", blurb: "Groundtruth: make the call, see what happens, know your gut — Wafflemade", moved: "https://www.wafflemade.com/groundtruth/", preservePath: true },
   { name: "Cirrus", blurb: "Nightwatch: keep watch on every film — Wafflemade", moved: "https://www.wafflemade.com/nightwatch/", preservePath: true },
   { name: "Stratus", blurb: "Landfall: you were there, get the stamp — Wafflemade", moved: "https://www.wafflemade.com/landfall/", preservePath: true },
-  { name: "Anvil", blurb: "Personal runbooks & how-tos — Wafflemade", moved: "https://www.wafflemade.com/anvil/", preservePath: true },
+  { name: "Anvil", blurb: "Pegboard: figure it out once, hang it where you'll find it — Wafflemade", moved: "https://www.wafflemade.com/pegboard/", preservePath: true },
   { name: "ArmyQuest", blurb: "Army Quest I: In Pursuit of the Eagle — coming soon to Wafflecade", moved: "https://www.wafflecade.com/armyquest/" },
 ];
 
